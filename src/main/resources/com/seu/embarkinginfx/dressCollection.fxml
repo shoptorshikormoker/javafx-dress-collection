@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="656.0" prefWidth="879.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.seu.embarkinginfx.Controller.DressCollectionController">
+   <children>
+      <Label layoutX="301.0" layoutY="22.0" text="Dress Collection" textFill="#943ca1" underline="true">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="28.0" layoutY="67.0" prefHeight="17.0" prefWidth="387.0" text="Dress Name : " />
+      <TextField fx:id="txtDressName" layoutX="28.0" layoutY="84.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label fx:id="smsError1" layoutX="28.0" layoutY="109.0" prefHeight="17.0" prefWidth="387.0" />
+      <Label layoutX="28.0" layoutY="140.0" prefHeight="17.0" prefWidth="387.0" text="Dress Type: " />
+      <ChoiceBox fx:id="cbDressType" layoutX="28.0" layoutY="162.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label fx:id="smsError2" layoutX="28.0" layoutY="186.0" prefHeight="17.0" prefWidth="387.0" />
+      <Label layoutX="28.0" layoutY="215.0" prefHeight="17.0" prefWidth="387.0" text="Available Size: " />
+      <ComboBox fx:id="cbSize" layoutX="28.0" layoutY="239.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label layoutX="28.0" layoutY="285.0" prefHeight="17.0" prefWidth="387.0" text="Dress Color: " />
+      <ColorPicker fx:id="cpColor" layoutX="32.0" layoutY="305.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label fx:id="smsError3" layoutX="28.0" layoutY="266.0" prefHeight="17.0" prefWidth="394.0" />
+      <Label fx:id="smsError4" layoutX="28.0" layoutY="331.0" prefHeight="17.0" prefWidth="394.0" />
+      <Label layoutX="28.0" layoutY="359.0" prefHeight="17.0" prefWidth="394.0" text="Price: (500 - 5000)" />
+      <Slider fx:id="sliderPrice" layoutX="27.0" layoutY="379.0" max="5000.0" min="500.0" prefHeight="14.0" prefWidth="394.0" value="500.0" />
+      <Label fx:id="smsError5" layoutX="28.0" layoutY="395.0" prefHeight="17.0" prefWidth="394.0" />
+      <Label layoutX="28.0" layoutY="425.0" prefHeight="17.0" prefWidth="387.0" text="Dress Details:" />
+      <TextArea fx:id="txtDetails" layoutX="28.0" layoutY="453.0" prefHeight="69.0" prefWidth="394.0" />
+      <Label fx:id="smsError6" layoutX="28.0" layoutY="523.0" prefHeight="17.0" prefWidth="394.0" />
+      <Separator layoutX="429.0" layoutY="82.0" orientation="VERTICAL" prefHeight="452.0" prefWidth="21.0" />
+      <Button layoutX="419.0" layoutY="575.0" mnemonicParsing="false" onAction="#handleSave" text="Save" />
+      <Button layoutX="789.0" layoutY="14.0" mnemonicParsing="false" text="Show List" />
+      <Label layoutX="473.0" layoutY="76.0" />
+      <Label layoutX="473.0" layoutY="85.0" prefHeight="17.0" prefWidth="378.0" text="Last Purchase Date:(YY-MM-DD) " />
+      <DatePicker fx:id="dpPurchaseDate" layoutX="473.0" layoutY="104.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label fx:id="smsError7" layoutX="473.0" layoutY="129.0" prefHeight="17.0" prefWidth="387.0" />
+      <Label layoutX="473.0" layoutY="157.0" prefHeight="17.0" prefWidth="387.0" text="Available Quantity: " />
+      <Spinner fx:id="spQuantity" layoutX="472.0" layoutY="180.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label fx:id="smsError8" layoutX="473.0" layoutY="207.0" prefHeight="17.0" prefWidth="387.0" />
+      <Label layoutX="472.0" layoutY="243.0" prefHeight="17.0" prefWidth="387.0" text="Discount Code: " />
+      <PasswordField fx:id="txtDiscountCode" layoutX="472.0" layoutY="264.0" prefHeight="25.0" prefWidth="387.0" />
+      <Label fx:id="smsError9" layoutX="472.0" layoutY="291.0" prefHeight="17.0" prefWidth="387.0" />
+      <Label layoutX="472.0" layoutY="325.0" prefHeight="17.0" prefWidth="387.0" text="Targated Customer: (Male/Female)" />
+      <RadioButton fx:id="genderMale" layoutX="470.0" layoutY="351.0" mnemonicParsing="false" text="Male">
+         <toggleGroup>
+            <ToggleGroup fx:id="genderToggleGroup" />
+         </toggleGroup></RadioButton>
+      <RadioButton layoutX="564.0" layoutY="351.0" mnemonicParsing="false" text="Female" toggleGroup="$genderToggleGroup" />
+      <Label fx:id="smsError10" layoutX="473.0" layoutY="371.0" prefHeight="17.0" prefWidth="387.0" />
+      <CheckBox fx:id="chkBoost" layoutX="470.0" layoutY="410.0" mnemonicParsing="false" prefHeight="17.0" prefWidth="394.0" text="Enable Facebook Boosting" />
+      <Label layoutX="470.0" layoutY="453.0" text="Upload picture:" />
+      <ImageView fx:id="imgDress" fitHeight="79.0" fitWidth="93.0" layoutX="603.0" layoutY="447.0" pickOnBounds="true" preserveRatio="true" />
+      <Label fx:id="smsError12" layoutX="290.0" layoutY="614.0" prefHeight="17.0" prefWidth="300.0" />
+      <Label fx:id="smsError11" layoutX="543.0" layoutY="558.0" prefHeight="17.0" prefWidth="246.0" />
+      <Button layoutX="622.0" layoutY="528.0" mnemonicParsing="false" onAction="#handleUploadButton" text="Upload" />
+   </children>
+</AnchorPane>

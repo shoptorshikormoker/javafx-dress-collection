@@ -1,0 +1,2 @@
+Joni,Sweater,Medium,0x4d3399ff,926.3157894736842,Dress1.,2026-01-03,5,Sr55,Male,true,file:/C:/Users/shopt/OneDrive/Pictures/134032484569173682.jpg
+Tithi,Hoodle,Large,0xb3e6b3ff,713.1578947368421,Dress2.,2026-01-02,6,aaa222,Female,true,file:/C:/Users/shopt/OneDrive/Pictures/134032484474530078.jpg

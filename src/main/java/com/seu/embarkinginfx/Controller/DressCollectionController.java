@@ -132,10 +132,6 @@ public class DressCollectionController implements Initializable {
         Dress dress = new Dress(name, type, size, color, price, details, purchaseDate, quantity, discount, gender, boosted, imagePath);
 
 
-        Filehelper filehelper = new Filehelper();
-        filehelper.writeToFile("src/main/resources/data/dress.txt", dress.getLine());
-
-
         clearAllFields();
         HelloApplication.switchToDressListScene(dress);
     }
